@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.2] - 2026-07-07
+
+### 🔧 Fixed
+- **Flake8 Compliance**: Resolved remaining code quality warnings, including arithmetic operator spacing (E226) and binary operator line breaks (W503).
+
 ## [1.0.1] - 2026-07-07
 
 ### 🔧 Fixed

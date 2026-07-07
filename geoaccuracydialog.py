@@ -360,10 +360,10 @@ class GeoAccuracyDialog(QDialog):
         tol_x = ref_layer.rasterUnitsPerPixelX() * 1e-2
         tol_y = ref_layer.rasterUnitsPerPixelY() * 1e-2
         extents_match = (
-            abs(ref_ext.xMinimum() - comp_ext.xMinimum()) < tol_x
-            and abs(ref_ext.xMaximum() - comp_ext.xMaximum()) < tol_x
-            and abs(ref_ext.yMinimum() - comp_ext.yMinimum()) < tol_y
-            and abs(ref_ext.yMaximum() - comp_ext.yMaximum()) < tol_y
+            abs(ref_ext.xMinimum() - comp_ext.xMinimum()) < tol_x and
+            abs(ref_ext.xMaximum() - comp_ext.xMaximum()) < tol_x and
+            abs(ref_ext.yMinimum() - comp_ext.yMinimum()) < tol_y and
+            abs(ref_ext.yMaximum() - comp_ext.yMaximum()) < tol_y
         )
         if not extents_match:
             self.status_label.setText(

@@ -637,7 +637,9 @@ class ErrorMatrix(np.ndarray):
         """
         suggs = []
         f1s = self.f1_scores
-        categories = self.categories or [f"Class {i+1}" for i in range(self.shape[0])]
+        categories = self.categories or [
+            f"Class {i + 1}" for i in range(self.shape[0])
+        ]
 
         # Check overall performance
         if self.overall_accuracy < 85.0:
@@ -678,7 +680,9 @@ class ErrorMatrix(np.ndarray):
         f1s = self.f1_scores
         users = self.users_accuracies
         prods = self.producers_accuracies
-        categories = self.categories or [f"Class {i+1}" for i in range(self.shape[0])]
+        categories = self.categories or [
+            f"Class {i + 1}" for i in range(self.shape[0])
+        ]
 
         headers_html = "".join(f"<th>{cat}</th>" for cat in categories)
         totals_col = self.sum(axis=1)
