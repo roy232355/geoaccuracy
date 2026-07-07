@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoAccuracy Plugin Documentation</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            background-color: #f8fafc;
+        }
+        h1 {
+            color: #0284c7;
+            font-size: 2.2rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        h2 {
+            color: #0f172a;
+            font-size: 1.5rem;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+        }
+        p {
+            margin-bottom: 1rem;
+        }
+        ul {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        .highlight {
+            background-color: #f1f5f9;
+            border-left: 4px solid #0284c7;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0.25rem;
+        }
+        .code {
+            font-family: monospace;
+            background-color: #f1f5f9;
+            padding: 0.2rem 0.4rem;
+            border-radius: 0.25rem;
+            font-size: 0.9rem;
+        }
+        footer {
+            margin-top: 4rem;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to GeoAccuracy's Documentation!</h1>
+    
+    <p><strong>GeoAccuracy</strong> is a QGIS plugin that automates the generation of confusion matrices (error matrices) and calculates advanced mapping accuracy statistics when comparing classified rasters against reference maps.</p>
+    
+    <div class="highlight">
+        <strong>Supported Metrics:</strong> Overall Accuracy, Cohen's Kappa, Balanced Accuracy, Matthews Correlation Coefficient (MCC), per-class F1-scores, and user/producer accuracies.
+    </div>
+
+    <h2>How to Use GeoAccuracy</h2>
+    <p>Follow these simple steps to perform an accuracy assessment:</p>
+    <ul>
+        <li>Ensure both your classified raster map and ground-truth reference raster map are loaded in QGIS.</li>
+        <li>Open the plugin via the toolbar button or by going to <span class="code">Plugins > Accuracy Assessment</span>.</li>
+        <li>Select your **Reference Map** layer from the dropdown.</li>
+        <li>Select your **Comparison Map** layer from the dropdown.</li>
+        <li>Click <strong>Select...</strong> next to the CSV Output File field, choose where to save the files, and specify a name.</li>
+        <li>Click <strong>OK</strong>.</li>
+    </ul>
+
+    <h2>Understanding the Output</h2>
+    <p>Upon completion, two files are exported to the target folder:</p>
+    <ul>
+        <li><strong>CSV Confusion Matrix</strong>: Standard-compliant comma-separated matrix containing raw pixel counts, totals, user accuracy, and producer accuracy.</li>
+        <li><strong>HTML Report</strong>: A responsive report featuring a colored confusion matrix table, diagnostic ratings (Excellent, Good, Fair, Poor), and category-specific suggestions.</li>
+    </ul>
+
+    <footer>
+        GeoAccuracy v1.0.0 Documentation. &copy; Jared Kibele.
+    </footer>
+</body>
+</html>

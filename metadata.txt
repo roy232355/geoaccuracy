@@ -1,0 +1,19 @@
+[general]
+name=GeoAccuracy
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+description=Generate confusion matrices and advanced mapping accuracy statistics (Overall, User, Producer, Balanced Accuracy, Cohen's Kappa, MCC, F1-Score, Quantity/Allocation Disagreements) comparing classified maps with ground truth rasters.
+version=1.0.0
+author=Rahul
+email=rahulmishak2323@gmail.com
+changelog=1.0.0 - Complete QGIS 3 and Python 3 migration. Replaced PyQt4/QGIS2 dependencies with modern Qt5/QgsProject. Implemented robust raster dimensions check to prevent mismatched shape crashes. Rewrote dialog UI dynamically in Python to eliminate PyQt compilation dependencies. Added robust file selection validation and informative dialog messages.
+experimental=False
+deprecated=False
+tags=accuracy assessment, remote sensing, error matrix, confusion matrix, map comparison, cohens kappa, mcc, f1-score, land cover validation
+homepage=https://github.com/roy232355
+tracker=https://github.com/roy232355
+repository=https://github.com/roy232355
+icon=icon.png
+category=Raster
+about=Generate confusion matrices and advanced mapping accuracy statistics (Overall, User, Producer, Balanced Accuracy, Cohen's Kappa, MCC, F1-Score, Quantity/Allocation Disagreements) comparing classified maps with ground truth rasters. Fully compliant with modern QGIS versions and optimized for large datasets.
+

@@ -1,0 +1,20 @@
+# GeoAccuracy Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [1.0.0] - 2026-07-07
+
+### 🌟 Added
+- **Matthews Correlation Coefficient (MCC)**: Implemented multiclass MCC computation for confusion matrices.
+- **Balanced Accuracy**: Added support for balanced accuracy to properly evaluate imbalanced datasets.
+- **Per-Class & Macro F1-Score**: Added class-wise F1-scores and overall macro-average F1-score.
+- **Interactive HTML Report Exporter**: Added generation of a beautifully styled, self-contained, responsive HTML report package.
+- **Automatic Interpretation Engine**: Provides plain-language rating (Excellent, Good, Fair, Poor) and suggestions for low-performing classes.
+- **Layer Details Display**: Dialog now displays layer dimensions, CRS, data type, and band count before running.
+- **CRS Mismatch Alert**: Interactive check prompts warnings if comparison/reference layers use different projections.
+- **Persistent Preferences**: Saves and recovers last selected layers and output directory between QGIS runs.
+
+### 🔧 Fixed
+- **Placeholder Code Removal**: Removed legacy `"your mom"` return inside `validate_comparison` with standard NumPy array and shape validation.
+- **Unused Import Removal**: Cleaned up unused imports (e.g. `QgsProject` in `geoaccuracy.py`) to reduce file footprint.
+- **PEP 8 Compliance**: Resolved E501 line length issues, blank lines after decorators (E304), and comment styling (E265/E266).
