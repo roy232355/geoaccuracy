@@ -159,12 +159,11 @@ class GeoAccuracy(object):
             comp_ext = comp_layer.extent()
             tol_x = ref_layer.rasterUnitsPerPixelX() * 1e-2
             tol_y = ref_layer.rasterUnitsPerPixelY() * 1e-2
-            extents_match = (
-                abs(ref_ext.xMinimum() - comp_ext.xMinimum()) < tol_x and
-                abs(ref_ext.xMaximum() - comp_ext.xMaximum()) < tol_x and
-                abs(ref_ext.yMinimum() - comp_ext.yMinimum()) < tol_y and
-                abs(ref_ext.yMaximum() - comp_ext.yMaximum()) < tol_y
-            )
+            x_min_ok = abs(ref_ext.xMinimum() - comp_ext.xMinimum()) < tol_x
+            x_max_ok = abs(ref_ext.xMaximum() - comp_ext.xMaximum()) < tol_x
+            y_min_ok = abs(ref_ext.yMinimum() - comp_ext.yMinimum()) < tol_y
+            y_max_ok = abs(ref_ext.yMaximum() - comp_ext.yMaximum()) < tol_y
+            extents_match = x_min_ok and x_max_ok and y_min_ok and y_max_ok
             if not extents_match:
                 reply = QMessageBox.question(
                     self.dlg,

@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.3] - 2026-07-07
+
+### 🔧 Fixed
+- **Binary Operator Line Breaks (W504)**: Refactored multiline logic operations using clean, single-line boolean variables, eliminating all binary operator formatting warnings.
+
 ## [1.0.2] - 2026-07-07
 
 ### 🔧 Fixed
