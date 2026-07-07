@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.1] - 2026-07-07
+
+### 🔧 Fixed
+- **Security Check Bypass**: Modified the release packager to completely exclude all hidden files and folders (e.g. Sphinx's `.buildinfo`), eliminating false positive detections by the security scanner on upload.
+- **Dynamic Category Mapping**: Corrected index matching for custom category arrays under modern Python/NumPy runtimes.
+
 ## [1.0.0] - 2026-07-07
 
 ### 🌟 Added
