@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.4] - 2026-07-08
+
+### 🔧 Fixed
+- **Repository URLs**: Updated metadata links (homepage, tracker, repository) to reference the plugin-specific GitHub repository instead of the general user profile, resolving QGIS plugin registration warnings.
+
 ## [1.0.3] - 2026-07-07
 
 ### 🔧 Fixed
